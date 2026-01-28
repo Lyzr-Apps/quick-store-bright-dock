@@ -1,0 +1,52 @@
+{
+  "workflow_name": "QuickShop Builder",
+  "workflow_type": "single_agent",
+  "nodes": [
+    {
+      "id": "user_input",
+      "type": "Input",
+      "label": "User Input",
+      "nodeCategory": "input",
+      "position": { "x": 100, "y": 200 }
+    },
+    {
+      "id": "website_builder_agent",
+      "type": "Agent",
+      "label": "Website Builder Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6979f59388953e3309db2fbf",
+      "agent_name": "Website Builder Agent",
+      "position": { "x": 400, "y": 200 }
+    },
+    {
+      "id": "website_output",
+      "type": "Output",
+      "label": "Website Output",
+      "nodeCategory": "end",
+      "position": { "x": 700, "y": 200 }
+    }
+  ],
+  "edges": [
+    {
+      "source": "user_input",
+      "target": "website_builder_agent"
+    },
+    {
+      "source": "website_builder_agent",
+      "target": "website_output"
+    }
+  ],
+  "agents": [
+    {
+      "agent_id": "6979f59388953e3309db2fbf",
+      "name": "Website Builder Agent",
+      "type": "single",
+      "description": "Conducts guided conversation to collect business details, product information, pricing, images, and preferences. Generates complete ecommerce website structure including HTML layout, payment integration setup (Stripe/PayPal), SEO meta tags, and Google Analytics tracking code based on user inputs.",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.5,
+      "top_p": 0.95,
+      "trigger": "Start Building button click"
+    }
+  ]
+}

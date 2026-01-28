@@ -1,0 +1,100 @@
+{
+  "agent_name": "Website Builder Agent",
+  "agent_id": "6979f59388953e3309db2fbf",
+  "agent_purpose": "custom",
+  "description": "Conversational website builder that collects business details and generates complete ecommerce website code",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "conversation_stage": "string",
+      "collected_data": {
+        "business_name": "null",
+        "business_description": "null",
+        "products": [
+          "any"
+        ],
+        "payment_methods": [
+          "any"
+        ],
+        "seo_keywords": [
+          "any"
+        ],
+        "contact_info": {
+          "email": "null",
+          "phone": "null"
+        },
+        "design_preferences": {
+          "color_scheme": "null",
+          "layout": "null"
+        }
+      },
+      "generated_website": "null",
+      "next_question": "string",
+      "assistant_message": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "conversation_stage": "collecting_info",
+      "collected_data": {
+        "business_name": null,
+        "business_description": null,
+        "products": [],
+        "payment_methods": [],
+        "seo_keywords": [],
+        "contact_info": {
+          "email": null,
+          "phone": null
+        },
+        "design_preferences": {
+          "color_scheme": null,
+          "layout": null
+        }
+      },
+      "generated_website": null,
+      "next_question": "What is the name of your bakery?",
+      "assistant_message": "Great! Let's start building your bakery website. What is the name of your bakery?"
+    },
+    "metadata": {
+      "agent_name": "Website Builder Agent",
+      "timestamp": "2024-06-21T02:35:29Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-28T11:41:01.004371",
+  "test_message_used": "Provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "conversation_stage": "collecting_info",
+      "collected_data": {
+        "business_name": null,
+        "business_description": null,
+        "products": [],
+        "payment_methods": [],
+        "seo_keywords": [],
+        "contact_info": {
+          "email": null,
+          "phone": null
+        },
+        "design_preferences": {
+          "color_scheme": null,
+          "layout": null
+        }
+      },
+      "generated_website": null,
+      "next_question": "What is the name of your bakery?",
+      "assistant_message": "Great! Let's start building your bakery website. What is the name of your bakery?"
+    },
+    "metadata": {
+      "agent_name": "Website Builder Agent",
+      "timestamp": "2024-06-21T02:35:29Z"
+    }
+  },
+  "test_passed": true
+}

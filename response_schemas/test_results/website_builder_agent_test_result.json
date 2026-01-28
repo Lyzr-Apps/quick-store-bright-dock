@@ -1,0 +1,38 @@
+{
+  "agent_name": "Website Builder Agent",
+  "agent_id": "6979f59388953e3309db2fbf",
+  "test_message": "I want to build a website for my bakery",
+  "expected_purpose": "assistant",
+  "timestamp": "2026-01-28T11:41:01.002598",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "conversation_stage": "collecting_info",
+      "collected_data": {
+        "business_name": null,
+        "business_description": null,
+        "products": [],
+        "payment_methods": [],
+        "seo_keywords": [],
+        "contact_info": {
+          "email": null,
+          "phone": null
+        },
+        "design_preferences": {
+          "color_scheme": null,
+          "layout": null
+        }
+      },
+      "generated_website": null,
+      "next_question": "What is the name of your bakery?",
+      "assistant_message": "Great! Let's start building your bakery website. What is the name of your bakery?"
+    },
+    "metadata": {
+      "agent_name": "Website Builder Agent",
+      "timestamp": "2024-06-21T02:35:29Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"conversation_stage\": \"collecting_info\",\n    \"collected_data\": {\n      \"business_name\": null,\n      \"business_description\": null,\n      \"products\": [],\n      \"payment_methods\": [],\n      \"seo_keywords\": [],\n      \"contact_info\": {\n        \"email\": null,\n        \"phone\": null\n      },\n      \"design_preferences\": {\n        \"color_scheme\": null,\n        \"layout\": null\n      }\n    },\n    \"generated_website\": null,\n    \"next_question\": \"What is the name of your bakery?\",\n    \"assistant_message\": \"Great! Let's start building your bakery website. What is the name of your bakery?\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Website Builder Agent\",\n    \"timestamp\": \"2024-06-21T02:35:29Z\"\n  }\n}"
+}
